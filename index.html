@@ -8,29 +8,55 @@
 </head>
 <body>
 
+<section>
+    <div class="container text-center bg-info">
+        <h2
+    </div>
+</section>
 
-    <form>
-        <h2>Login Form</h2>
-        <label for="uname">Username</label>
-            <br>
-            <input type="text" id="uname" class="form-control" placeholder="Enter here" required>
-            <br>  
+<div class="container-lg mt-4 text-center">
+    <div class="row g-5">
+
+        <form>
+
+            <div class="col-md-5 mb-2">
+                <div class="card">
+                    <div class="card-body">
+
+                        <div class="row">
+                            <div class="col mb-3 mt-3">
+                                <h4 class="fw-bold">Account Log In</h4>
+
+                            </div>
+                        </div>
+
+                        <div class="col mb-3 mt-3">
+                                <label for="uname">Username</label>
+                                <input type="text" id="uname" class="form-control" placeholder="Enter here" required>
+                        </div>
+
+                        <div class="col mb-3 mt-3">
+                                <label for="pwd">Password</label>
+                                <input type="password" id="pwd" class="form-control" placeholder="Enter here" required>
+
+                                <p id="display"></p>
 
 
-        <label for="pwd">Password</label>
-            <br>
-            <input type="password" id="pwd" class="form-control" placeholder="Enter here" required>
-            <br> 
-        
-        <p id="display"></p>
+                                <input type="button" name="button" id="loginBTN" value="Login" class="btn btn-info rounded-5" onclick="authenticate()">
 
 
-        <input type="button" name="button" id="loginBTN" value="Login" class="btn btn-info rounded-5" onclick="authenticate()">
+                                <input type="reset" name="button" id="cancel" value="Cancel" class="btn btn-info rounded-5" >
+                        </div>
 
 
-         <input type="reset" name="button" id="cancel" value="Cancel" class="btn btn-info rounded-5" >
-    </form>
 
+                    </div>
+                </div>
+            </div>
+        </form>
+
+    </div>
+</div>
 
     <script>
         let attempt_counter = 0;
